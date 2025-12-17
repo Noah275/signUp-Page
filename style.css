@@ -1,0 +1,189 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: #FEF6EF;
+}
+
+.signUpWrapper{
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    padding-top: 10rem;
+    gap: 13rem;
+}
+
+.signUpImgBox{
+    width: 350px;
+    height: 80vh;
+}
+
+.signUpBg{
+    background-color: #FCE2CE;
+    border-top-left-radius: 200px;
+    border-top-right-radius: 200px;
+    width: 100%;
+    height: 100%;
+}
+
+.signUpImg{
+    position: relative;
+}
+
+.signUpImg > img{
+    position: absolute;
+    width: 450px;
+    left: 2rem;
+    top: 2rem;
+}
+
+.signUpBox{
+    width: 400px;
+}
+
+.signUpHeader > h1{
+    text-align: center;
+    font-family: "Rubik", sans-serif;
+    text-transform: capitalize;
+    font-size: 30px;
+}
+
+.signUpInput{
+    margin-top: 3rem;
+}
+
+.signUpInputContent{
+    border: 1px solid #757575;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.7rem 1.5rem;
+    border-radius: 25px;
+}
+
+.signUpInputContent > img{
+    width: 20px;
+}
+
+.signUpInputContent  > input{
+    border: none;
+    background-color: #FEF6EF;
+    width: 100%;
+    font-family: "Rubik", sans-serif;
+    font-size: 13px;
+}
+
+.signUp__Input{
+    position: relative;
+}
+
+.signUp__Input > h4{
+    position: absolute;
+    top: -0.5rem;
+    left: 2.5rem;
+    text-transform: capitalize;
+    font-size: 14px;
+    font-family: "Rubik", sans-serif;
+    background-color: #FEF6EF;
+    padding: 0 1rem;
+    color: #757575;
+    font-weight: 400;
+}
+
+.signUpInputContent1{
+     border: 1px solid #757575;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.7rem 1.5rem;
+    border-radius: 25px;
+}
+
+.signUpPass{
+    display: flex;
+    gap: 0.7rem;
+}
+
+.signUpPass > img{
+    width: 20px;
+}
+
+.signUpPass > input{
+    border: none;
+    background-color: #FEF6EF;
+    width: 100%;
+    font-family: "Rubik", sans-serif;
+    font-size: 13px;
+}
+
+.signUp_PassImg > img{
+    width: 20px;
+}
+
+.sigUpButton{
+    display: flex;
+    justify-content: center;
+    margin-top: 4.5rem;
+}
+
+.sigUpButton > button{
+    width: 100%;
+    font-family: "Rubik", sans-serif;
+    text-transform: capitalize;
+    background-color: #FCE2CE;
+    color: #92613A;
+    font-weight: 450;
+    font-size: 15px;
+    padding-block: 0.8rem;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.signUpContent{
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.signUpContent > p{
+    color: #553922;
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    opacity: 0.5;
+}
+
+.signInBox{
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.signInBox > p{
+    color: #553922;
+    font-family: "Rubik", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    opacity: 0.5;
+
+}
+
+.signInBox > a{
+    color: #C3824E;
+    font-family: "Rubik", sans-serif;
+    font-size: 14px;
+    text-decoration: none;
+
+}
+
+
+
+
