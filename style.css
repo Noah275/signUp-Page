@@ -76,6 +76,7 @@ header{
     width: 100%;
     font-family: "Rubik", sans-serif;
     font-size: 13px;
+    outline: none;
 }
 
 .signUp__Input{
@@ -119,6 +120,7 @@ header{
     width: 100%;
     font-family: "Rubik", sans-serif;
     font-size: 13px;
+    outline: none;
 }
 
 .signUp_PassImg > img{

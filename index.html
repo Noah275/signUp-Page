@@ -1,83 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sign-Up Screen</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <header>
-        <div class="signUpWrapper">
-
-            <div class="signUpImgBox">
-                <div class="signUpBg">
-                    <div class="signUpImg">
-                        <img src="images/young man with laptop computer working at home office.png" alt="man">
-                    </div>
-                </div>
+      <div class="signUpWrapper">
+        <div class="signUpImgBox">
+          <div class="signUpBg">
+            <div class="signUpImg">
+              <img
+                src="images/young man with laptop computer working at home office.png"
+                alt="man"
+              />
             </div>
-
-            <div class="signUpBox">
-                <div class="signUpHeader">
-                    <h1>create account</h1>
-                </div>
-
-                <div class="signUpInput">
-                    <div class="signUp__Input">
-                        <h4>email</h4>
-                    </div>
-                   
-                    <div class="signUpInputContent">
-                        <img src="images/mail-02 - 24px.png" alt="logo">
-                        <input type="email" placeholder="email@gmail.com">
-                    </div>
-                </div>
-
-                <div class="signUpInput">
-                    <div class="signUp__Input">
-                        <h4>Phone no</h4>
-                    </div>
-                   
-                    <div class="signUpInputContent">
-                        <img src="images/smart-phone-01 - 24px.png" alt="logo">
-                        <input type="text" placeholder="Enter your phone no">
-                    </div>
-                </div>
-
-                <div class="signUpInput">
-                    <div class="signUp__Input">
-                        <h4>password</h4>
-                    </div>
-                   
-                    <div class="signUpInputContent1">
-                        <div class="signUpPass">
-                        <img src="images/lock-password - 24px.png" alt="logo">
-                        <input type="password" placeholder="Enter your password">
-                        </div>
-
-                        <div class="signUp_PassImg">
-                            <img src="images/view-off-slash - 24px.png" alt="logo">
-                        </div>
-                    </div>
-                </div>
-
-                <div class="sigUpButton">
-                    <button>create account</button>
-                </div>
-
-                <div class="signUpContent">
-                    <p>- or -</p>
-                </div>
-
-                <div class="signInBox">
-                    <p>Already have an account?</p>
-                    <a href="#">Sign in</a>
-                </div>
-            </div>
-
-
+          </div>
         </div>
+
+        <div class="signUpBox">
+          <div class="signUpHeader">
+            <h1>create account</h1>
+          </div>
+
+          <form id="signUp-form">
+            <div class="signUpInput">
+              <div class="signUp__Input">
+                <h4>email</h4>
+              </div>
+
+              <div class="signUpInputContent">
+                <img src="images/mail-02 - 24px.png" alt="logo" />
+                <input
+                  type="email"
+                  placeholder="email@gmail.com"
+                  name="mail"
+            
+                />
+              </div>
+            </div>
+
+            <div class="signUpInput">
+              <div class="signUp__Input">
+                <h4>Phone no</h4>
+              </div>
+
+              <div class="signUpInputContent">
+                <img src="images/smart-phone-01 - 24px.png" alt="logo" />
+                <input
+                  type="text"
+                  placeholder="Enter your phone no"
+                  name="number"
+                
+                />
+              </div>
+            </div>
+
+            <div class="signUpInput">
+              <div class="signUp__Input">
+                <h4>password</h4>
+              </div>
+
+              <div class="signUpInputContent1">
+                <div class="signUpPass">
+                  <img src="images/lock-password - 24px.png" alt="logo" />
+                  <input
+                    type="password"
+                    placeholder="Enter your password"
+                    name="pwd"
+                   
+                  />
+                </div>
+
+                <div class="signUp_PassImg">
+                  <img src="images/view-off-slash - 24px.png" alt="logo" />
+                </div>
+              </div>
+            </div>
+
+            <div class="sigUpButton">
+              <button type="submit">create account</button>
+            </div>
+          </form>
+
+          <div class="signUpContent">
+            <p>- or -</p>
+          </div>
+
+          <div class="signInBox">
+            <p>Already have an account?</p>
+            <a href="login.html">Sign in</a>
+          </div>
+        </div>
+      </div>
     </header>
-</body>
+
+    <script src="app.js"></script>
+  </body>
 </html>
